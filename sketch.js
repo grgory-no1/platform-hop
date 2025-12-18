@@ -209,9 +209,7 @@ function start() {
     soundTrack.setVolume(volumeSlider.value); // Set initial volume
   }
 
-  volumeSlider.addEventListener('input', () => {
-    soundTrack.setVolume(volumeSlider.value);
-  });
+ 
 }
 
 const startButton = document.getElementById('startButton');
@@ -250,5 +248,11 @@ function resetGame() {
   clearInterval(rightTimer);
   platforms.length = 0;
 }
+
+volumeSlider.addEventListener('input', () => {
+  if (soundTrack) {
+    soundTrack.setVolume(volumeSlider.value);
+  }
+});
 
 
