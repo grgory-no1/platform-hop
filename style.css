@@ -1,0 +1,81 @@
+:root {
+  --bg-main: #eaf6ff;
+  --bg-game: #cce7ff;
+  --border-dark: #2c3e50;
+  --button-main: #3498db;
+  --button-hover: #2980b9;
+  --text-main: #2c3e50;
+  --platform-main: #27ae60;
+  --player-main: #e74c3c;
+}
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--bg-game), white);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  text-align: center;
+  color: var(--text-main);
+}
+
+canvas {
+  display: block;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  #startButton{
+    font-size: 20px;
+    padding: 12px 30px;
+    margin: 20px auto;
+
+    background-color: var(--button-main);
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  #startButton:hover {
+    background-color: var(--button-hover);
+  }
+  
+  #game {
+    display: none;
+    width: 400px;
+    height: 600px;
+    margin: 30px auto;
+
+    position : relative;
+    overflow: hidden;
+
+    background: linear-gradient(var(--bg-game), var(--bg-main));
+    border: 3px solid var(--border-dark);
+    border-radius: 12px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  }
+  
+  #doodler {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    bottom: 100px;
+    left: 170px;
+    border-radius: 50%;
+    z-index: 10;
+  }
+  
+  #scoreboard{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  
+  
